@@ -1,0 +1,6 @@
+{
+  "name": "Smart Heat Exchanger Performance Monitoring & Predictive Analysis System",
+  "description": "An interactive, real-time industrial dashboard to monitor thermal efficiency, perform heat transfer calculations (LMTD, effectiveness), detect operating faults, and run predictive maintenance trend analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
